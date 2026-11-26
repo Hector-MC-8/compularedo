@@ -1,0 +1,32 @@
+COMPULAREDO - VERSION CON PANEL ADMINISTRATIVO
+
+REQUISITOS
+- XAMPP para Windows con Apache, MySQL y PHP.
+- PHP con extensiones PDO y pdo_mysql habilitadas (incluidas normalmente en XAMPP).
+
+INSTALACION
+1. Descomprime esta carpeta dentro de C:\xampp\htdocs\.
+2. La carpeta debe quedar como C:\xampp\htdocs\COMPULAREDO_CON_PANEL\.
+3. Abre XAMPP Control Panel e inicia Apache y MySQL.
+4. Entra a http://localhost/phpmyadmin
+5. Selecciona Importar y carga database/compularedo.sql.
+6. Revisa api/config.php. En XAMPP normalmente el usuario es root y la contraseña está vacía.
+7. Abre http://localhost/COMPULAREDO_CON_PANEL/
+
+ACCESO ADMINISTRATIVO INICIAL
+Usuario: admin
+Contraseña: CompuLaredo2026!
+Cambia esta contraseña antes de usar el sistema en un servidor público.
+
+FUNCIONES
+- Catálogo desde MySQL, búsqueda y filtro por categoría.
+- Carrito de consulta en el navegador (no procesa pagos).
+- Registro de solicitudes técnicas en MySQL.
+- Inicio de sesión administrativo con contraseña almacenada mediante hash.
+- Alta y eliminación de productos.
+- Consulta de solicitudes recibidas.
+
+IMPORTANTE
+- Es un proyecto local de desarrollo. No publiques el panel sin cambiar credenciales y reforzar seguridad (HTTPS, CSRF, límites de intentos, copias de seguridad).
+- Imágenes externas requieren internet. Precios y productos son datos de ejemplo y deben validarse.
+- Si MySQL usa otra contraseña, actualiza DB_PASS en api/config.php.
